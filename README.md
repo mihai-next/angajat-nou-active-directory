@@ -24,4 +24,4 @@ Dacă `angajati.csv` lipsește, `Angajare.ps1` creează o listă de exemplu.
 
 Am scris scripturile cu ajutorul AI (Claude Code). Le-am rulat eu pe serverul meu de laborator (Windows Server 2022, domeniu de test), întâi în mod de test, apoi pe bune, și am verificat rezultatul în Active Directory. Numele din exemple sunt inventate.
 
-**Laposi Mihai-Emil** · [mihaitech.ro](https://mihaitech.ro/#angajat-nou)
+**Laposi Mihai-Emil** · [mihaitech.ro](https://mihaitech.ro/conturi-active-directory-powershell.html)
